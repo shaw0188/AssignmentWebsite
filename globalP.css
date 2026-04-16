@@ -36,9 +36,9 @@ table.spin-table {
 } /* close of spin-table, ID spinoff, same reason*/
 
 caption {font-size: 40px;
-	 text-align: centre;}
+	 text-align: center;}
 thead	{font-size: 40px;
-	 text-align: centre;}
+	 text-align: center;}
 footer {clear: both;
 	padding: 10px;
 	font-size: 75%;
